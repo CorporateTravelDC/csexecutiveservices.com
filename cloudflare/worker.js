@@ -28,6 +28,9 @@ const WRANGLER   = "https://wrangler.csexecutiveservices.com";
 const CF_PAGES   = "https://csexec-pages.pages.dev";
 const GH_PAGES   = "https://corporatetraveldc.github.io/csexecutiveservices-website";
 const PI_TIMEOUT = 3000; // ms — adjust upward for slower Pi cold-starts
+// 2026-12-02: /api/ gets longer. A form POST that timed out at 3 s showed the visitor the "unavailable" panel
+// although the Pi went on to deliver it (the API now answers before sending; this is the margin).
+const API_TIMEOUT = 15000; // ms — nginx proxy_read_timeout for /api/contact is 15 s
 
 export default {
   async fetch(request, env, ctx) {
@@ -49,7 +52,7 @@ export default {
       const resp = await Promise.race([
         fetch(upstream),
         new Promise((_, reject) =>
-          setTimeout(() => reject(new Error("timeout")), PI_TIMEOUT)
+          setTimeout(() => reject(new Error("timeout")), isAPI ? API_TIMEOUT : PI_TIMEOUT)
         ),
       ]);
 

@@ -62,7 +62,8 @@
         <div class="footer-col-title">Correspondence</div>
         <div class="footer-links">
           <a href="mailto:reservations@csexecutiveservices.com">reservations@csexecutiveservices.com</a>
-          <a href="tel:+15715402261">(571) 540-2261</a>
+          <a href="tel:+15714580713">(571) 458-0713</a>
+          <a href="tel:+15713438545">(571) 343-8545</a>
           <a href="/contact.html">Online Enquiry</a>
           <a href="https://www.linkedin.com/in/coreysheldon" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in new tab)</span></a>
         </div>

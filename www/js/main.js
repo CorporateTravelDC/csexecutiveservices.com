@@ -91,7 +91,8 @@
     'Please correspond with the firm directly at ' +
     '<a href="mailto:reservations@csexecutiveservices.com" class="status-link">' +
     'reservations@csexecutiveservices.com</a> or by telephone at ' +
-    '<a href="tel:+15715402261" class="status-link">(571) 540-2261</a>. ' +
+    '<a href="tel:+15714580713" class="status-link">(571) 458-0713</a> or ' +
+    '<a href="tel:+15713438545" class="status-link">(571) 343-8545</a>. ' +
     'Your enquiry will receive the same attention by either means.';
 
   function showSuccess(container, headline, body) {

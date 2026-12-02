@@ -16,7 +16,7 @@ All correspondence is held in confidence.
 
 - **Email:** reservations@csexecutiveservices.com
 - **Direct:** corey.sheldon@csexecutiveservices.com
-- **Telephone:** [(571) 540-2261](tel:+15715402261)
+- **Telephone:** [(571) 458-0713](tel:+15714580713) · [(571) 343-8545](tel:+15713438545)
 - **Location:** Arlington County, Virginia — serving the Washington, DC
   metropolitan area
 - **LinkedIn:** [linkedin.com/in/coreysheldon](https://www.linkedin.com/in/coreysheldon)

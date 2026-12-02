@@ -39,7 +39,7 @@ a booking widget, not a price list, not a "Get a Quote" button.
 All inquiries come through one of three channels:
 1. Email (reservations / public) — reservations@csexecutiveservices.com
 2. Email (principal direct) — corey.sheldon@csexecutiveservices.com
-2. Telephone — (571) 540-2261
+2. Telephone — (571) 458-0713 or (571) 343-8545
 3. Online enquiry form (contact page) → forwarded to firm as email → firm responds
    by the client's preferred method (asked on the form)
 
@@ -49,7 +49,7 @@ message, and preferred method of response (Email / Telephone / Either).
 ## Contact Details
 
 - Email: reservations@csexecutiveservices.com
-- Telephone: (571) 540-2261
+- Telephone: (571) 458-0713 · (571) 343-8545
 - LinkedIn: https://www.linkedin.com/in/coreysheldon
 
 ## Brand

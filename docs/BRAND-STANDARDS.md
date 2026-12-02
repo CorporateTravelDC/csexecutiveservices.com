@@ -52,7 +52,7 @@ Enquiries are received through three channels:
 
 1. **Reservations / Public Enquiries** — reservations@csexecutiveservices.com
 2. **Principal Direct** — corey.sheldon@csexecutiveservices.com
-3. **Telephone** — (571) 540-2261
+3. **Telephone** — (571) 458-0713 or (571) 343-8545 (2026-12-01: (571) 540-2261 is retired and was never ported; it must not appear anywhere)
 3. **Online enquiry form** — submitted through the firm's website, forwarded internally,
    responded to by the client's preferred means
 
